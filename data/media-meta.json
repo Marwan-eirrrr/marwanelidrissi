@@ -1,0 +1,146 @@
+{
+ "qloud-affiche": {
+  "w": 2928,
+  "h": 3946
+ },
+ "qloud-tag": {
+  "w": 3136,
+  "h": 4704
+ },
+ "qloud-walk": {
+  "w": 2550,
+  "h": 3825
+ },
+ "qloud-duo": {
+  "w": 2639,
+  "h": 3299
+ },
+ "qloud-car": {
+  "w": 4000,
+  "h": 6000
+ },
+ "qloud-arm": {
+  "w": 4000,
+  "h": 5000
+ },
+ "sonata-bite": {
+  "w": 2773,
+  "h": 4160
+ },
+ "sonata-cheers": {
+  "w": 2773,
+  "h": 4160
+ },
+ "sonata-table": {
+  "w": 2773,
+  "h": 4160
+ },
+ "sonata-pizza": {
+  "w": 2773,
+  "h": 4160
+ },
+ "tapis-boys": {
+  "w": 3888,
+  "h": 5184
+ },
+ "tapis-filles": {
+  "w": 3888,
+  "h": 5184
+ },
+ "affiche-backroom": {
+  "w": 3264,
+  "h": 2448
+ },
+ "affiche-anniv": {
+  "w": 3264,
+  "h": 2448
+ },
+ "affiche-montrouge": {
+  "w": 3359,
+  "h": 2448
+ },
+ "affiche-barbecue": {
+  "w": 3264,
+  "h": 2448
+ },
+ "live-yellow": {
+  "w": 2268,
+  "h": 4032
+ },
+ "live-dragon": {
+  "w": 2268,
+  "h": 4032
+ },
+ "live-screen": {
+  "w": 2268,
+  "h": 4032
+ },
+ "live-stage": {
+  "w": 4032,
+  "h": 2268
+ },
+ "rue-facade": {
+  "w": 3456,
+  "h": 5184
+ },
+ "rue-ruelle": {
+  "w": 3456,
+  "h": 5184
+ },
+ "rue-balcon": {
+  "w": 2464,
+  "h": 3499
+ },
+ "rue-neptune": {
+  "w": 3456,
+  "h": 5184
+ },
+ "rue-market": {
+  "w": 5184,
+  "h": 3456
+ },
+ "rue-cinema": {
+  "w": 3264,
+  "h": 2448
+ },
+ "portrait-sunset": {
+  "w": 4000,
+  "h": 6000
+ },
+ "portrait-blue": {
+  "w": 3456,
+  "h": 5184
+ },
+ "portrait-flash": {
+  "w": 5184,
+  "h": 2920
+ },
+ "portrait-fur": {
+  "w": 3464,
+  "h": 5202
+ },
+ "archive-cars": {
+  "w": 4031,
+  "h": 3023
+ },
+ "archive-birthday": {
+  "w": 1600,
+  "h": 1182
+ },
+ "tapis-solo-1": {
+  "w": 3888,
+  "h": 5184
+ },
+ "tapis-solo-2": {
+  "w": 3888,
+  "h": 5184
+ },
+ "tapis-affiche": {
+  "w": 1650,
+  "h": 2334
+ },
+ "qloud-sticker": {
+  "w": 1158,
+  "h": 1400
+ }
+}

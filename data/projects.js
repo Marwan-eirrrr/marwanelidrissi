@@ -1,0 +1,167 @@
+// ─────────────────────────────────────────────────────────────
+//  Projets — textes provisoires à relire / ajuster
+//  gallery : lignes d'images. type = full | duo | duo-offset | trio | solo-left | solo-right
+// ─────────────────────────────────────────────────────────────
+
+export const projects = [
+  {
+    slug: 'qloudlight',
+    title: 'QLOUDLIGHT',
+    color: 'blue',
+    kicker: 'Collection release',
+    year: '2025',
+    client: 'QLOUDLIGHT',
+    role: ['Direction artistique', 'Photographie', 'Design d’affiches'],
+    place: 'Pop-up · B Coffee, Paris 4e',
+    tags: ['DA', 'Photo', 'Affiche'],
+    cover: 'qloud-duo',
+    coverPos: '50% 30%',
+    preview: ['qloud-car', 'qloud-affiche', 'qloud-walk', 'qloud-arm', 'qloud-tag'],
+    intro:
+      'Pour la sortie de la collection denim de QLOUDLIGHT, j’ai construit l’univers visuel du lancement : lookbook en extérieur, détails de coupe en gros plan et affiche du pop-up store.',
+    body:
+      'Le parti pris : du mouvement, du grain et du denim brut. Une marque qui se porte dehors, pas en studio. L’affiche reprend le flou des photos et le porte-clé logo devient l’élément graphique central.',
+    note: 'tout est brut, même la lumière',
+    gallery: [
+      { type: 'solo-right', imgs: ['qloud-affiche'], caption: 'Affiche — pop-up 27 & 28 juin, vernissage le 27' },
+      { type: 'duo', imgs: ['qloud-walk', 'qloud-car'] },
+      { type: 'duo-offset', imgs: ['qloud-arm', 'qloud-tag'], caption: 'Détails : surpiqûres, effilochés, porte-clé logo' },
+    ],
+  },
+  {
+    slug: 'le-sonata',
+    title: 'LE SONATA',
+    color: 'yellow',
+    kicker: 'Shooting restaurant',
+    year: '2025',
+    client: 'Le Sonata',
+    role: ['Direction artistique photo', 'Diffusion'],
+    place: 'Contenus réseaux sociaux',
+    tags: ['DA photo', 'Diffusion'],
+    cover: 'sonata-cheers',
+    coverPos: '50% 45%',
+    preview: ['sonata-cheers', 'sonata-bite', 'sonata-pizza', 'sonata-table'],
+    intro:
+      'Une série pour Le Sonata pensée comme un dîner entre amis : flash direct, mains qui se croisent, fromage qui file.',
+    body:
+      'Pas d’assiettes posées sur fond blanc, de la vie à table. J’ai dirigé le shooting puis piloté la diffusion des contenus sur les réseaux du restaurant.',
+    note: 'on a mangé après. promis.',
+    gallery: [
+      { type: 'duo', imgs: ['sonata-bite', 'sonata-table'] },
+      { type: 'solo-left', imgs: ['sonata-pizza'], caption: 'Flash direct, couleurs saturées : l’énergie avant la perfection' },
+    ],
+  },
+  {
+    slug: 'tapis-rouge',
+    title: 'TAPIS ROUGE',
+    color: 'red',
+    kicker: 'Projet d’école',
+    year: '2026',
+    client: 'Projet scolaire',
+    role: ['Photographie', 'Mise en scène', 'Affiche', 'Vidéo'],
+    place: 'Studio — Men of the Year',
+    tags: ['Photo', 'Affiche', 'Vidéo'],
+    cover: 'tapis-boys',
+    coverPos: '50% 45%',
+    preview: ['tapis-boys', 'tapis-affiche', 'tapis-solo-1', 'tapis-filles', 'tapis-solo-2'],
+    intro:
+      'Un tapis rouge rond, un fond noir total, une prise de vue en plongée. Une seule règle, déclinée en portraits de groupe, portraits solo, affiche et film.',
+    body:
+      'Les corps s’empilent, les regards convergent vers l’objectif. L’affiche « Men of the Year » assemble les plongées en grille, comme une planche contact, et le film vertical « Lab of the Year » fait bouger le dispositif.',
+    note: 'vue d’en haut, tout le monde est égal',
+    gallery: [
+      { type: 'solo-right', imgs: ['tapis-affiche'], caption: 'Affiche « Men of the Year » — la planche contact devient le visuel' },
+      { type: 'duo-offset', imgs: ['tapis-solo-1', 'tapis-solo-2'], caption: 'Portraits solo — même cercle, une personne à la fois' },
+      { type: 'solo-left', imgs: [{ video: 'tapis-film' }], caption: 'Film vertical « Lab of the Year »' },
+      { type: 'full', imgs: ['tapis-filles'] },
+    ],
+  },
+  {
+    slug: 'club-5c',
+    title: 'CLUB 5C',
+    color: 'magenta',
+    kicker: 'Compte Instagram & affiches',
+    year: '2026',
+    client: 'Club 5C',
+    role: ['Design graphique', 'Photographie', 'Création de contenu'],
+    place: 'Instagram — soirées 2026',
+    tags: ['Instagram', 'Affiche', 'Système graphique'],
+    cover: 'affiche-montrouge',
+    coverPos: '50% 50%',
+    preview: ['affiche-backroom', 'affiche-anniv', 'affiche-montrouge', 'affiche-barbecue'],
+    intro:
+      'CLUB 5C est un compte Instagram à part entière, avec sa propre identité : chaque soirée a son affiche, et toutes suivent le même système, une photo prise sur le vif, un titre, une date, une couleur pure.',
+    body:
+      'Quatre soirées, quatre couleurs. Le titre et la date en capitales étendues, centrés, à la même taille : l’identité tient en une règle, se reconnaît dans le feed au premier coup d’œil, et chaque nouvelle affiche se fabrique en cinq minutes.',
+    note: 'une soirée = une couleur',
+    system: true,
+    gallery: [
+      { type: 'full', imgs: ['affiche-backroom'] },
+      { type: 'duo', imgs: ['affiche-anniv', 'affiche-barbecue'] },
+    ],
+  },
+  {
+    slug: 'live',
+    title: 'LIVE',
+    color: 'green',
+    kicker: 'Photographie de concert',
+    year: '2025 — 26',
+    client: 'Personnel',
+    role: ['Photographie'],
+    place: 'Concerts & festivals',
+    tags: ['Photo', 'Live'],
+    cover: 'live-stage',
+    coverPos: '50% 40%',
+    preview: ['live-yellow', 'live-dragon', 'live-screen', 'live-stage'],
+    intro: 'Dans la fosse, au milieu des téléphones levés.',
+    body:
+      'Je shoote les concerts comme des tableaux : un faisceau, une silhouette, une couleur qui déborde. Le public fait partie du cadre.',
+    note: 'les bras levés comptent aussi',
+    gallery: [{ type: 'trio', imgs: ['live-yellow', 'live-dragon', 'live-screen'] }],
+  },
+  {
+    slug: 'carnet-de-rue',
+    title: 'CARNET DE RUE',
+    color: 'blue',
+    kicker: 'Photographie de voyage',
+    year: '2025',
+    client: 'Personnel',
+    role: ['Photographie'],
+    place: 'Rome & ailleurs',
+    tags: ['Photo', 'Street'],
+    cover: 'rue-market',
+    coverPos: '50% 50%',
+    preview: ['rue-neptune', 'rue-facade', 'rue-ruelle', 'rue-balcon', 'rue-market'],
+    intro: 'Façades ocre, linge aux fenêtres, une lumière qui tombe à pic entre deux immeubles.',
+    body: 'Je marche, j’attends, je déclenche. Un carnet de notes visuelles, sans mise en scène.',
+    note: 'lever la tête, toujours',
+    gallery: [
+      { type: 'trio', imgs: ['rue-facade', 'rue-ruelle', 'rue-balcon'] },
+      { type: 'solo-right', imgs: ['rue-neptune'], caption: 'Rome — fontaine de Neptune, Piazza Navona' },
+    ],
+  },
+  {
+    slug: 'portraits',
+    title: 'PORTRAITS',
+    color: 'yellow',
+    kicker: 'Série en cours',
+    year: '2025 — 26',
+    client: 'Personnel',
+    role: ['Photographie', 'Direction'],
+    place: 'Extérieur & studio',
+    tags: ['Photo', 'Portrait'],
+    cover: 'portrait-flash',
+    coverPos: '50% 40%',
+    preview: ['portrait-blue', 'portrait-sunset', 'portrait-fur', 'portrait-flash'],
+    intro: 'Lumière du soir, flash frontal, néons bleus.',
+    body: 'Chaque portrait cherche la lumière qui ressemble à la personne, puis lui laisse la place.',
+    note: 'regarde-moi',
+    gallery: [
+      { type: 'duo', imgs: ['portrait-sunset', 'portrait-blue'] },
+      { type: 'solo-right', imgs: ['portrait-fur'], caption: 'Boutique vintage, lumière d’intérieur' },
+    ],
+  },
+]
+
+export const getProject = (slug) => projects.find((p) => p.slug === slug)
+export const projectIndex = (slug) => projects.findIndex((p) => p.slug === slug)
